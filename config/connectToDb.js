@@ -2,7 +2,7 @@ const { default: mongoose } =  require("mongoose")
 
 module.exports  =  async () => {
 	try {
-		await  mongoose.connect("mongodb+srv://admin:admin@cluster0.babl8mu.mongodb.net/?appName=Cluster0")
+		await  mongoose.connect("აქ თქვენი ლინკი")
 		console.log('connected successfully')
 	} catch (error) {
 		console.log(error, "cound not connect mongoDb")
